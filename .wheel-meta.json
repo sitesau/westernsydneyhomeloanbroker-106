@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1090,
+  "structure": "umbrella",
+  "slug": "westernsydneyhomeloanbroker-106",
+  "project": "mortgage-brokers-western-sydney-documents-needed-0aa2d2d8846d9c",
+  "parent_t1_ref": "westernsydneyhomeloanbroker-152",
+  "node_role": "feeder",
+  "money_target": "westernsydneyhomeloanbroker.com.au",
+  "primary_kw": "mortgage brokers western sydney documents needed",
+  "intended_url": "https://sites-e470-2.web.app/mortgage-brokers-western-sydney-documents-needed-0aa2d2d8846d9c/",
+  "tier": "T2",
+  "writeback_nonce": "4c88b7eabb881fec",
+  "links": [
+    {
+      "target_url": "http://mortgage-brokers-western-sydney-0ec6414779a25c507653dd561cd436b.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "Mortgage Brokers Western Sydney: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
